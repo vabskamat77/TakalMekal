@@ -1,7 +1,7 @@
-import {askConfirm} from './dialogs.js?v=5.7';
+import {askConfirm} from './dialogs.js?v=5.8';
 import {quiz} from './config.js?v=4.26';
-import {mountBank} from './questions.js?v=5.7';
-import {load,save,channel,defaults,validate} from './store.js?v=5.7';
+import {mountBank} from './questions.js?v=5.8';
+import {load,save,channel,defaults,validate} from './store.js?v=5.8';
 const $=id=>document.getElementById(id);let s,busy=false,prompting=false;
 const direct=r=>[1,2,3,4].includes(r);
 const pendingAnswer=x=>Boolean(x.activeQuestion&&(!x.answerUnlocked||!x.answerVisible));

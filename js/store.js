@@ -1,4 +1,4 @@
-import {validateBank} from './questions.js?v=5.7';
+import {validateBank} from './questions.js?v=5.8';
 import {quiz} from './config.js?v=4.26';
 export const defaultScoring=()=>({1:{direct:10,passed:5,incorrect:0},2:{direct:10,passed:5,incorrect:0},3:{clue1:25,clue2:20,clue3:15,clue4:10,clue5:5},4:{item:5}});
 export const defaults=()=>({version:1,quizCompleted:false,roundNames:quiz.rounds.map(r=>r.name),questions:[],questionOrder:"sequential",activeQuestion:null,clueStage:0,usedQuestions:[],completedRounds:[],startedRounds:[],directDone:{1:[],2:[],3:[],4:[]},lockedRound:null,originTeam:null,passCount:0,scoring:defaultScoring(),history:[],teams:[...quiz.teams],scores:Array.from({length:4},()=>[0,0,0,0]),screen:'home',round:1,team:null,mode:'direct'});
