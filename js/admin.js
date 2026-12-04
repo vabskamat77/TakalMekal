@@ -1,6 +1,6 @@
 import {quiz} from './config.js?v=4.26';
-import {mountBank} from './questions.js?v=4.41';
-import {load,save,channel,defaults,validate} from './store.js?v=4.41';
+import {mountBank} from './questions.js?v=4.42';
+import {load,save,channel,defaults,validate} from './store.js?v=4.42';
 const $=id=>document.getElementById(id);let s,busy=false;
 const roundName=r=>s.roundNames[r-1];
 const status=m=>$('status').textContent=m;
